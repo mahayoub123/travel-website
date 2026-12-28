@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+
 import "./globals.css";
+import { LanguageProvider } from "@/context/LanguageContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,19 +18,21 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Travel Website | Explore the World",
-    template: "%s | Travel Website",
+    default: "HiLink | Discover the World",
+    template: "%s | HiLink",
   },
   description:
-    "Discover breathtaking destinations, explore unique experiences, and plan your next unforgettable journey.",
+    "Discover breathtaking destinations, explore nature, and create unforgettable outdoor adventures with HiLink.",
   keywords: [
+    "HiLink",
     "Travel",
     "Tourism",
     "Destinations",
-    "Travel Experiences",
+    "Camping",
     "Adventure",
+    "Outdoor Activities",
   ],
-  applicationName: "Travel Website",
+  applicationName: "HiLink",
 };
 
 export default function RootLayout({
@@ -40,8 +44,11 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <LanguageProvider>{children}</LanguageProvider>
+      </body>
     </html>
   );
 }
