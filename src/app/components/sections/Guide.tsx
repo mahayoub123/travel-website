@@ -26,7 +26,7 @@ export default function Guide() {
         >
           <div className="relative h-[480px] overflow-hidden rounded-[2.5rem]">
             <Image
-              src="/images/guide.jfif"
+              src="/images/guide.png"
               alt="Beautiful outdoor adventure"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -36,7 +36,7 @@ export default function Guide() {
 
           <div className="absolute -bottom-10 -right-5 h-64 w-48 overflow-hidden rounded-3xl border-8 border-white shadow-xl sm:-right-10">
             <Image
-              src="/images/guide-1.jfif"
+              src="/images/guide-1.png"
               alt="Nature exploration"
               fill
               sizes="200px"

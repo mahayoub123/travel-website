@@ -8,9 +8,9 @@ import { motion } from "framer-motion";
 import { useLanguage } from "@/context/LanguageContext";
 
 const destinationImages = [
-  "/images/camp-1.jfif",
-  "/images/camp-2.jfif",
-  "/images/camp-3.jfif",
+  "/images/camp-1.png",
+  "/images/camp-2.png",
+  "/images/camp-3.png",
 ];
 
 const ratings = ["4.9", "4.8", "4.9"];

@@ -95,7 +95,7 @@ export default function Hero() {
         >
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] shadow-2xl">
             <Image
-              src="/images/hero.jfif"
+              src="/images/mountain.png"
               alt="Beautiful mountain landscape"
               fill
               priority
