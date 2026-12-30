@@ -72,7 +72,7 @@ export default function GetApp() {
         >
           <div className="relative mx-auto aspect-[3/4] max-h-[500px] overflow-hidden rounded-[2rem] border-8 border-white/20 bg-white/10 shadow-2xl">
             <Image
-              src="/images/app-screen.jpg"
+              src="/images/logo.png"
               alt="HiLink mobile application"
               fill
               sizes="(max-width: 768px) 100vw, 400px"
